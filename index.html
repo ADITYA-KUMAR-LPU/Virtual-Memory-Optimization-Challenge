@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Virtual Memory Optimization Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Virtual Memory Optimization Simulator</h1>
+
+    <label>Page Reference String</label>
+    <input type="text" id="pages" placeholder="Example: 7 0 1 2 0 3 0">
+
+    <label>Number of Frames</label>
+    <input type="number" id="frames" placeholder="Example: 3">
+
+    <label>Select Algorithm</label>
+    <select id="algorithm" onchange="resetResult()">
+        <option value="FIFO">FIFO</option>
+        <option value="LRU">LRU</option>
+        <option value="OPTIMAL">Optimal</option>
+    </select>
+
+    <button onclick="simulate()">Simulate</button>
+    <button class="reset-btn" onclick="resetAll()">Reset</button>
+
+    <div id="result">
+        <i>Enter input and click Simulate</i>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
